@@ -7,8 +7,8 @@
 
 # Below line This line specifies that files with extensions .cmd or .CMD should be treated as text files, 
 # and Git should use CRLF (carriage return line feed) as the end-of-line character.
-*.{cmd,[cC][mM][dD]} text eol=crlf
+*.[cC][mM][dD] text eol=crlf
 
 # Similarly, the below line specifies that files with extensions .bat or .BAT should be treated as text files,
 # and Git should use CRLF (carriage return line feed) as the end-of-line character.
-*.{bat,[bB][aA][tT]} text eol=crlf
+*.[bB][aA][tT] text eol=crlf
