@@ -3,7 +3,19 @@
 
 # Don't stage and/or commit object files
 *.o
+*.obj
 
 # Don't stage and/or commit .out extension files which is a compiled executable file
 # created in unix-like operating systems such as Linux
 *.out
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Debugging files
+*.pdb
+*.dSYM/
+
+# Build directories
+build/
