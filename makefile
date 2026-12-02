@@ -1,15 +1,16 @@
-Test: link_main_test
+Test: main.exe
 
-link_main_test: main_test.o optional_test.o
+main.exe: main_test.o optional_test.o
 	g++ main_test.o optional_test.o -o main.exe
 
-compile_main_test: link_main_test
-	g++ main_test.cpp optional_test.cpp -c
+main_test.o: main_test.cpp
+	g++ -c main_test.cpp -o main_test.o
+
+optional_test.o: optional_test.cpp
+	g++ -c optional_test.cpp -o optional_test.o
 
 clean:
-	rm *.o *.exe
+	rm -f *.o *.exe
 
-
-
-
+.PHONY: Test clean
 
