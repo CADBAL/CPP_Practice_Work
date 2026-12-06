@@ -47,5 +47,6 @@
         "typeinfo": "cpp"
     },
     "C_Cpp.default.compilerPath": "/usr/bin/g++", // For Windows: set compilerPath to "C:\\msys64\\ucrt64\\bin\\g++.exe"
-    "C_Cpp.default.cppStandard": "c++23"
+    "C_Cpp.default.cppStandard": "c++23",
+    "cmake.sourceDirectory": "/home/alex/CPP_Practice_Work/raylib"
 }
