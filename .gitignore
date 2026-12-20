@@ -19,3 +19,6 @@
 
 # Build directories
 build/
+
+# In case I accidently create a workspace in VS CODE
+*.code-workspace
